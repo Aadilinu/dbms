@@ -5,6 +5,7 @@
 
 
 print("hi aadil")
+print("GNITC")
 
 
 # In[ ]:
